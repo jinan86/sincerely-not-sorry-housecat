@@ -18,19 +18,20 @@ joke in the last few words.
 
 ## The entry
 
-> I am sorry your coffee drowned the keyboard, but you left the mug on the
-> edge of my warmest napping spot, so I gave the keys the bath they were
-> clearly begging for.
+> I am sorry your coffee drowned the keyboard, but you left the mug
+> teetering on the edge of my warmest napping spot, so I gave the keys the
+> bath they had clearly been begging for.
 
-It blames the human for parking the mug on the edge of the cat's warmest
-napping spot, treats the spill as a favour the keys were begging for, and
-lands the joke in the final words. No blame taken, no repair offered.
+It blames the human for leaving the mug teetering on the edge of the cat's
+warmest napping spot, treats the spill as a favour the keys had been
+begging for, and lands the joke in the final words. No blame taken, no
+repair offered.
 
 ## How it works
 
 `main.py` is deterministic, uses no network and reads no files outside this
-repository. It validates the line (one sentence, 1–200 characters, not only
-whitespace) and writes it to `/output/entry.txt` (or
+repository. It validates the line (one sentence, 110–200 characters, no
+`!`/`?`/`;`/`:`, cat's own voice) and writes it to `/output/entry.txt` (or
 `$OUTPUT_DIR/entry.txt` when testing locally).
 
 ```sh
